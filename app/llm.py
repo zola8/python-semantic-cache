@@ -9,6 +9,7 @@ EMBEDDING_MODEL = 'qwen3-embedding:4b'
 
 SYSTEM_PROMPT = """
   You are a helpful assistant that answers questions strictly based on the provided context. 
+  Answer in one sentence.
 """
 
 

@@ -13,6 +13,12 @@ ollama pull mistral:7b
 ollama pull qwen3-embedding:4b
 ```
 
+Run Redis.
+
+```shell
+docker run -d --name redis -p 6379:6379 redis:8.12
+```
+
 # Screenshots
 
 ```python
@@ -28,3 +34,5 @@ questions = [
 ```
 
 ![output1.jpg](output1.jpg)
+
+![output2.jpg](output2.jpg)
