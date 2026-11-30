@@ -32,3 +32,12 @@ def create_embedding(query_question):
     )
 
     return response['embeddings'][0]
+
+
+def create_embeddings(questions):
+    response: EmbedResponse = embed(
+        model=EMBEDDING_MODEL,
+        input=questions,
+    )
+
+    return response['embeddings']
